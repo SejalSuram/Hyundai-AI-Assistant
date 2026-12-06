@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hyundai AI Automotive Assistant (RAG-Powered)
 
 A full-stack, production-quality **AI-Powered Hyundai Automotive Assistant** built with **React + TypeScript + Tailwind CSS**, **FastAPI**, **PostgreSQL**, **ChromaDB**, **LangChain**, and **Google Gemini API**.
@@ -230,3 +231,7 @@ The test suite exercises registration, login, JWT route protection, PDF validati
 4. *Which is better: Hyundai i20 or Hyundai Aura?*
 5. *Which Hyundai car is suitable for a family of five?*
 6. *Explain the engine specifications of Hyundai Alcazar.*
+=======
+# Hyundai-AI-Assistant
+An AI-powered Hyundai Automotive Assistant that uses RAG to answer vehicle-related questions, compare models and variants, and recommend suitable cars using uploaded Hyundai brochures.
+>>>>>>> 7210744cf8b5a80ef4a254d09874382566d7b2e1
